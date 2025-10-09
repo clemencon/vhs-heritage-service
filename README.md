@@ -56,7 +56,9 @@ Our competitive advantage is **curation and availability**. We have titles you l
 1. Discovery & Sign-Up
    - Visitors browse our online catalog of 25,000+ titles
    - They create an account and select a subscription tier
-   - Tiers: Classic (1 tape at a time, €14.99/month), Deluxe (3 tapes, €24.99/month), Collector (5 tapes + priority shipping, €39.99/month)
+   - Tiers: Classic (1 tape at a time, €17.99/month), Deluxe (3 tapes, €29.99/month), Collector (5 tapes + priority shipping, €44.99/month)
+   - No monthly rental limit, rent as much as you want!
+     However, the practical limit is set by shipping times, so realistically members rent 2-5 tapes per month on the Classic tier, more on higher tiers.
 
 2. Queue Management
    - Members build a "rental queue", a prioritized wishlist of tapes they want
@@ -66,7 +68,7 @@ Our competitive advantage is **curation and availability**. We have titles you l
 3. Fulfillment
    - When a member returns a tape (or when they first join), we check their queue
    - We identify which tape to send from our warehouse based on availability
-   - We ship via Bpost (1-3 day delivery depending on member location within Belgium)
+   - We ship via Bpost (2-4 day delivery depending on member location within Belgium)
    - The member receives the tape, watches it, and returns it in our prepaid envelope
 
 4. Return & Repeat
@@ -176,7 +178,7 @@ We're exploring:
 ## Key Terms (as we use them)
 
 - **Member/Customer** - someone with an active subscription (we use these interchangeably)
-- **Tape/Copy/Asset** - a physical VHS or Betamax tape (sometimes we say "copy" when talking about duplicates of the same title)
+- **Tape/Copy/Asset** - a physical VHS tape (sometimes we say "copy" when talking about duplicates of the same title)
 - **Title/Movie** - the actual film content (e.g., "The Matrix" is a title; we might have 30 copies of it)
 - **Queue** - a member's prioritized list of tapes they want to rent
 - **Rental** - an active checkout of a tape to a member
